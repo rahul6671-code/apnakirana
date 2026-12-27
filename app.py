@@ -5,7 +5,7 @@ from typing import Any
 
 import streamlit as st
 
-from apnakirana.business_rules import (
+from business_rules import (
     MAX_DELIVERY_RADIUS_KM,
     PLATFORM_SHARE_PARTNER_RIDER,
     delivery_fee,

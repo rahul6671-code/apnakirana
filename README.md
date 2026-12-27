@@ -7,7 +7,7 @@ An interactive demo of a neighbourhood Kirana commerce platform. It includes a c
 ## What is included
 
 - `app.py` — Streamlit application with Customer and Kirana Partner experiences.
-- `apnakirana/business_rules.py` — delivery-fee bands, order totals and Partner Kirana rider fee split.
+- `business_rules.py` — delivery-fee bands, order totals and Partner Kirana rider fee split. (A copy is also kept inside `apnakirana/` for package-based use.)
 - `static/index.html` — the standalone browser prototype created earlier.
 - `tests/test_business_rules.py` — tests for delivery fees, distance limits and order calculations.
 - `requirements.txt` — Python dependencies.
@@ -66,8 +66,8 @@ pytest -q
 ## Publish to GitHub
 
 1. Create a new empty GitHub repository named `apnakirana`.
-2. Extract this project ZIP.
-3. Open a terminal in the extracted `apnakirana-github` folder.
+2. Extract this project ZIP. The ZIP contents are already at the project root; `app.py`, `business_rules.py` and `requirements.txt` should sit beside each other.
+3. Open a terminal in the extracted project folder.
 4. Run:
 
 ```bash
