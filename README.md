@@ -101,3 +101,7 @@ Replace `YOUR-USERNAME` with your GitHub username.
 - Streamlit session state keeps demo data for the current browser session. Restarting or resetting the app clears the demo state.
 - A real launch would need user authentication, persistent database storage, validated addresses and geocoding, real store catalogues, payment integration, WhatsApp Business integration, rider matching/dispatch, notifications, audit logs, and operational support processes.
 - The HTML prototype is included at `static/index.html` and can be opened directly in a browser without Python.
+
+### Important: keep the theme configuration when uploading to GitHub
+
+Keep the hidden `.streamlit` folder at the repository root. It contains `config.toml`, which sets ApnaKirana's green-and-light theme. The app also enforces readable text and control colors through CSS, so the dashboard remains legible if a browser or Cloud theme preference differs. On GitHub, confirm that `.streamlit/config.toml` is present beside `app.py`.

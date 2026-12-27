@@ -43,7 +43,57 @@ ORDER_STATES = ["Order received", "Accepted by store", "Preparing", "Picked up",
 st.markdown(
     """
     <style>
-    :root { --ak-green:#1f7049; --ak-pale:#e9f4ed; }
+    /* Force a readable light theme even when Streamlit Cloud/browser defaults to dark mode. */
+    :root {
+        color-scheme: light !important;
+        --text-color: #17231d !important;
+        --secondary-text-color: #647267 !important;
+        --background-color: #f7f9f6 !important;
+        --secondary-background-color: #ffffff !important;
+        --primary-color: #1f7049 !important;
+        --ak-green:#1f7049;
+        --ak-pale:#e9f4ed;
+    }
+    html, body, .stApp, [data-testid="stAppViewContainer"],
+    [data-testid="stMain"], [data-testid="stMainBlockContainer"] {
+        background-color: #f7f9f6 !important;
+        color: #17231d !important;
+    }
+    section[data-testid="stSidebar"], [data-testid="stSidebarContent"] {
+        background-color: #edf3ed !important;
+        color: #17231d !important;
+    }
+    [data-testid="stMarkdownContainer"],
+    [data-testid="stMarkdownContainer"] p,
+    [data-testid="stMarkdownContainer"] li,
+    [data-testid="stWidgetLabel"],
+    [data-testid="stWidgetLabel"] p,
+    [data-testid="stCaptionContainer"],
+    [data-testid="stCaptionContainer"] p,
+    [data-testid="stMetricLabel"],
+    [data-testid="stMetricValue"],
+    [data-testid="stMetricDelta"],
+    [data-testid="stSubheader"],
+    h1, h2, h3, h4, p, label {
+        color: #17231d !important;
+    }
+    [data-testid="stTabs"] button { color: #405448 !important; }
+    [data-testid="stTabs"] button[aria-selected="true"] { color: #1f7049 !important; }
+    [data-baseweb="select"] div, [data-baseweb="select"] span,
+    [data-baseweb="input"] input, textarea {
+        color: #17231d !important;
+        background-color: #ffffff !important;
+    }
+    div.stButton > button:not([kind="primary"]) {
+        color: #17231d !important;
+        background: #ffffff !important;
+        border: 1px solid #d7e2d8 !important;
+    }
+    div.stButton > button[kind="primary"] {
+        color: #ffffff !important;
+        background: #1f7049 !important;
+        border-color: #1f7049 !important;
+    }
     .stApp { background: #f7f9f6; }
     [data-testid="stHeader"] { background: rgba(247,249,246,.92); }
     .block-container { padding-top: 1.4rem; padding-bottom: 3rem; max-width: 1450px; }
